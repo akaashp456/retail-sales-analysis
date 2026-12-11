@@ -1,10 +1,9 @@
-# retail-sales-analysis
-A retail sales data analysis project using Python, Pandas, NumPy, Matplotlib, and Seaborn. This project explores sales, profit, product categories, customer segments, discounts, and shipping performance to identify useful business insights through data analysis and visualisation.
-# Retail Sales Analysis 📊
+# Retail Sales Analysis 
 
 About the Project
 
 This is my first business data analysis project. I worked with a retail sales dataset to understand sales performance, product profitability, customer segments, and discount patterns.
+A retail sales data analysis project using Python, Pandas, NumPy, Matplotlib, and Seaborn. This project explores sales, profit, product categories, customer segments, discounts, and shipping performance to identify useful business insights through data analysis and visualisation.
 
 I used Python to explore the data, find useful insights, and create visualisations.
 
