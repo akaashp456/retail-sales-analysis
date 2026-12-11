@@ -50,4 +50,3 @@ This project helped me understand how data can be used to identify business tren
 
 ---
 
-**Created as a learning and portfolio project.**
